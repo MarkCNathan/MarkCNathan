@@ -4,7 +4,7 @@ I maintain [Benchplot](https://github.com/MarkCNathan/benchplot), a browser note
 
 In this simulated pendulum experiment, ten swings take **10 s at 25 cm**, **21 s at 100 cm** and **30 s at 225 cm**. The line fits almost perfectly. Look at what it misses.
 
-[![Residuals of squared period against pendulum length. At 25, 100 and 225 cm the residuals are −0.167, +0.268 and −0.100 s². The fit has R² = 0.99659. Open these readings in Benchplot.](pendulum.svg)](https://benchplot-lab-7gn.ruddychutney512.chatgpt.site/#timing=210)
+[![Residuals of squared period against pendulum length. At 25, 100 and 225 cm the residuals are −0.167, +0.268 and −0.100 s². The fit has R² = 0.99659. Open these readings in Benchplot.](pendulum.svg)](https://markcnathan.github.io/benchplot/#timing=210)
 
 <details>
 <summary>Check the calculation</summary>
@@ -13,7 +13,7 @@ The **100 cm** reading is worth repeating first. The measured T² is (21 s ÷ 10
 
 </details>
 
-[Try the timing lab](https://benchplot-lab-7gn.ruddychutney512.chatgpt.site/labs/timing) · [Classroom kits](https://github.com/MarkCNathan/benchplot/tree/main/docs/classroom) · [Download offline](https://github.com/MarkCNathan/benchplot/releases/latest) · [Open issues](https://github.com/MarkCNathan/benchplot/issues)
+[Try the timing lab](https://markcnathan.github.io/benchplot/labs/timing.html) · [Classroom kits](https://github.com/MarkCNathan/benchplot/tree/main/docs/classroom) · [Download offline](https://github.com/MarkCNathan/benchplot/releases/latest) · [Open issues](https://github.com/MarkCNathan/benchplot/issues)
 
 **Want to help?** Try the [simulated decimal-comma example](https://github.com/MarkCNathan/benchplot#copying-from-a-spreadsheet-with-decimal-commas) in your spreadsheet. The expected slope is 2.25. If you get a different result, [report the steps](https://github.com/MarkCNathan/benchplot/issues/new?template=observation.md) with the spreadsheet app and browser you used. Please leave out personal data.
 
