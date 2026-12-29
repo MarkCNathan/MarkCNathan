@@ -17,8 +17,8 @@ The **100 cm** reading is worth repeating first. The measured T² is (21 s ÷ 10
 
 ## Help improve Benchplot
 
-- **Physics** · [Can a warming resistor still give a nearly straight graph?](https://github.com/MarkCNathan/benchplot/issues/22) Propose simulated readings and check them with a calculator. You can write the example in your browser.
-- **JavaScript** · [Keep measurement units visible on custom graphs](https://github.com/MarkCNathan/benchplot/issues/21) so readers can distinguish metres from centimetres after export.
+- **Screen reader users** · [Can you tell two overlapping measurements apart?](https://github.com/MarkCNathan/benchplot/issues/25) Try four simulated readings and share what your reader announces.
+- **Physics** · [Explore a warming resistor](https://github.com/MarkCNathan/benchplot/blob/main/docs/examples/resistor-heating.md) or [contribute a lab example](https://github.com/MarkCNathan/benchplot/blob/main/CONTRIBUTING.md#a-first-contribution-without-coding).
 - **Spreadsheet testing** · Try the [simulated decimal-comma example](https://github.com/MarkCNathan/benchplot#copying-from-a-spreadsheet-with-decimal-commas) in your spreadsheet. The expected slope is 2.25. If you get a different result, [report the steps](https://github.com/MarkCNathan/benchplot/issues/new?template=observation.md) with the spreadsheet app and browser you used. Please leave out personal data.
 
 I use OpenAI Codex to help build, document and test Benchplot and to prepare examples like this one.
