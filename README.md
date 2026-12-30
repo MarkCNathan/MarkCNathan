@@ -1,4 +1,4 @@
-I maintain [Benchplot](https://github.com/MarkCNathan/benchplot), a browser notebook for physics labs. It works offline and lets you check a straight-line fit against each measurement.
+I maintain [Benchplot](https://github.com/MarkCNathan/benchplot), an offline browser notebook for physics labs. It lets you compare a straight-line fit with each measurement.
 
 ## Which timing would you repeat?
 
@@ -15,8 +15,17 @@ The **100 cm** reading is worth repeating first. The measured T² is (21 s ÷ 10
 
 [Try the timing lab](https://markcnathan.github.io/benchplot/labs/timing.html) · [Classroom kits](https://github.com/MarkCNathan/benchplot/tree/main/docs/classroom) · [Download offline](https://github.com/MarkCNathan/benchplot/releases/latest) · [Open issues](https://github.com/MarkCNathan/benchplot/issues)
 
+## Go from a spreadsheet to a lab report
+
+| What you want to check | Tool | Try it |
+| --- | --- | --- |
+| How much do readings vary at one setting? | [Trialspread](https://github.com/MarkCNathan/trialspread) groups repeated measurements and shows each difference from the mean. | [Two rulers, same spread](https://github.com/MarkCNathan/trialspread/blob/main/docs/zero-offset.md) · [Open the notebook](https://markcnathan.github.io/trialspread/) |
+| Does a straight line fit across settings? | [Benchplot](https://github.com/MarkCNathan/benchplot) shows the fitted line, residuals and derived physics quantities. | [Move a spring ruler’s zero](https://markcnathan.github.io/benchplot/labs/spring.html) |
+| Will conversion lose recorded digits? | [Labpaste](https://github.com/MarkCNathan/labpaste) checks two spreadsheet columns locally and reports invalid cells. | [Preserve zeros and exponents](https://github.com/MarkCNathan/labpaste#keep-the-recorded-precision) |
+
 ## Contributions to other projects
 
+- **slop-check** · Keep Haskell comments visible to the scanner after names such as `foldl'` and promoted constructors. [Merged parser fix](https://github.com/tisankanj/slop-check/pull/815)
 - **TraceLens** · A fictional device-to-dashboard event stream and a replay check for integration testing. [Merged example](https://github.com/LeORM96/TraceLens/pull/3)
 - **runDelta** · A Markdown report warning for incomplete or mismatched comparison data. [Merged fix](https://github.com/adityaprasad-01/runDelta/pull/24)
 
@@ -24,6 +33,7 @@ The **100 cm** reading is worth repeating first. The measured T² is (21 s ÷ 10
 
 - **Screen reader users** · [Can you tell two overlapping measurements apart?](https://github.com/MarkCNathan/benchplot/issues/25) Try four simulated readings and share what your reader announces.
 - **Physics** · Compare stopwatch precision for 10 and 20 swings using simulated readings. [Open calculation task](https://github.com/MarkCNathan/benchplot/issues/26)
+- **JavaScript** · [Help a student find the invalid measurement](https://github.com/MarkCNathan/benchplot/issues/31) when blank lines change the numbering in the paste dialog.
 - **Spreadsheet testing** · Try the [simulated decimal-comma example](https://github.com/MarkCNathan/benchplot#copying-from-a-spreadsheet-with-decimal-commas) in your spreadsheet. The expected slope is 2.25. If you get a different result, [report the steps](https://github.com/MarkCNathan/benchplot/issues/new?template=observation.md) with the spreadsheet app and browser you used. Please leave out personal data.
 
-I use OpenAI Codex to help build, document and test Benchplot and to prepare open-source patches and examples.
+I use OpenAI Codex to help build, document and test these tools and to prepare open-source patches and examples.
