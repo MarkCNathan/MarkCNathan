@@ -27,13 +27,13 @@ The **100 cm** reading is worth repeating first. The measured T² is (21 s ÷ 10
 
 - **slop-check** · Keep Haskell comments visible to the scanner after names such as `foldl'` and promoted constructors. [Merged parser fix](https://github.com/tisankanj/slop-check/pull/815)
 - **TraceLens** · A fictional device-to-dashboard event stream and a replay check for integration testing. [Merged example](https://github.com/LeORM96/TraceLens/pull/3)
-- **runDelta** · A Markdown report warning for incomplete or mismatched comparison data. [Merged fix](https://github.com/adityaprasad-01/runDelta/pull/24)
+- **runDelta** · A Markdown report warning for incomplete or mismatched comparison data. [Merged fix](https://github.com/adityaprasad-01/runDelta/pull/24) · [How to run the optional Chromium tests](https://github.com/adityaprasad-01/runDelta/pull/25)
 
 ## Help improve Benchplot
 
 - **Screen reader users** · [Can you tell two overlapping measurements apart?](https://github.com/MarkCNathan/benchplot/issues/25) Try four simulated readings and share what your reader announces.
 - **Physics** · Compare stopwatch precision for 10 and 20 swings using simulated readings. [Open calculation task](https://github.com/MarkCNathan/benchplot/issues/26)
-- **JavaScript** · [Help a student find the invalid measurement](https://github.com/MarkCNathan/benchplot/issues/31) when blank lines change the numbering in the paste dialog.
+- **Offline testing** · [Save a simulated pendulum experiment](https://github.com/MarkCNathan/benchplot#save-an-unfinished-experiment) with 20 swings and one blank time. Reopen it offline. Do the count and blank cell survive? If either changes, [report the steps](https://github.com/MarkCNathan/benchplot/issues/new?template=observation.md) with your browser and device.
 - **Spreadsheet testing** · Try the [simulated decimal-comma example](https://github.com/MarkCNathan/benchplot#copying-from-a-spreadsheet-with-decimal-commas) in your spreadsheet. The expected slope is 2.25. If you get a different result, [report the steps](https://github.com/MarkCNathan/benchplot/issues/new?template=observation.md) with the spreadsheet app and browser you used. Please leave out personal data.
 
 I use OpenAI Codex to help build, document and test these tools and to prepare open-source patches and examples.
